@@ -1,0 +1,50 @@
+{
+  "$schema": "https://kisekiterm.dev/schemas/manifest.v1.schema.json",
+  "schemaVersion": 1,
+  "id": "lihenyan",
+  "name": "离恨烟 · Li Hen Yan",
+  "nameI18n": {
+    "en": "Li Hen Yan",
+    "zh": "离恨烟"
+  },
+  "subtitle": "UI02 构图 · JPG 原画母版 · 左侧明暗自然融合",
+  "subtitleI18n": {
+    "zh": "UI02 构图 · JPG 原画母版 · 左侧明暗自然融合",
+    "en": "UI02 composition · JPG native master · natural left-side exposure blend"
+  },
+  "version": "2.0.0",
+  "appearance": "dark",
+  "category": "terminal",
+  "pairedTheme": null,
+  "tags": [
+    "anime",
+    "ink-wash",
+    "lihenyan",
+    "dark",
+    "live-shader",
+    "jpg-native",
+    "ui02-baseline",
+    "community-shader"
+  ],
+  "authors": [
+    {
+      "name": "Li Hen Yan Project"
+    }
+  ],
+  "license": "MIT",
+  "creditsFile": "CREDITS.md",
+  "layers": [
+    "palette",
+    "syntax",
+    "ui",
+    "atmosphere",
+    "typography",
+    "overrides"
+  ],
+  "minEngineVersion": "2.0.0",
+  "preview": "previews/preview.png",
+  "provenance": {
+    "wallpaperOrigin": "licensed",
+    "shaderOrigin": "original"
+  }
+}
